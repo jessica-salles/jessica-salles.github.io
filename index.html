@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jessica Salles Henrique · Data portfolio</title>
+<meta name="description" content="Data scientist trained as a research scientist. Learning projects in Python, SQL, statistics and machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f8f3ea,#21161a);--ink:light-dark(#2a1a20,#f3ebe6);--soft:light-dark(#5f4b50,#c4b3b0);
+--sea:light-dark(#d5b9b2,#4a2f37);--contour:light-dark(#6d2e46,#e0b9b3);--route:light-dark(#975e61,#e7a7aa);
+--card:light-dark(#fffdf9,#2d1f24);--line:light-dark(#cebebe,#45323a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px)}
+.top b{font-weight:800}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.top nav a{text-decoration:none;color:var(--soft);font-weight:600;padding:8px 0}
+.top nav a:hover{color:var(--ink)}
+</style>
+<header class="top"><div class="wrap">
+  <b>Jessica Salles Henrique</b>
+  <nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--sea)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p.lead{font-size:18px;max-width:34em;margin:18px 0 26px}
+.hero .who{font-weight:600;color:var(--contour);margin:0 0 12px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.map{position:relative;background:var(--bg);border-radius:18px;box-shadow:0 18px 40px -24px rgba(19,36,46,.45);overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 14px;padding:14px 18px 16px;border-top:1px solid var(--line);font-size:13px}
+.legend a{text-decoration:none;display:flex;gap:8px;align-items:baseline}
+.legend i{font-style:normal;font-weight:800;color:var(--route)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band hero"><div class="wrap">
+  <div>
+    <p class="who">PhD in Neuroscience · Data Science &amp; AI</p>
+    <h1>A scientific mindset, applied to data.</h1>
+    <p class="lead">My experience in academic research shaped the way I think, question and work with data. Today, I bring that same scientific rigor beyond academia, exploring new datasets and turning data into meaningful insights.</p>
+    <div class="cta">
+      <a class="btn main" href="#projects">See the projects</a>
+      <a class="btn" href="https://github.com/jessica-salles">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/jessicasalleshenrique/">LinkedIn</a>
+    </div>
+  </div>
+  <figure class="map" style="margin:0" aria-label="A topographic map with a route linking six numbered project stations">
+    <svg viewBox="0 0 600 360" role="img">
+      <defs>
+        <path id="c" d="M300 180c80-70 190-40 200 10s-60 120-170 110-210-10-200-80 90-110 170-40z"/>
+      </defs>
+      <rect width="600" height="360" fill="var(--bg)"/>
+      <g fill="none" stroke="var(--contour)" stroke-width="1.2" opacity=".55">
+        <use href="#c" transform="translate(300 180) scale(1.55) translate(-300 -180)"/>
+        <use href="#c" transform="translate(300 180) scale(1.3) translate(-300 -180)"/>
+        <use href="#c" transform="translate(300 180) scale(1.07) translate(-300 -180)"/>
+        <use href="#c" transform="translate(300 180) scale(.85) translate(-300 -180)"/>
+        <use href="#c" transform="translate(300 180) scale(.63) translate(-300 -180)"/>
+        <use href="#c" transform="translate(300 180) scale(.42) translate(-300 -180)"/>
+        <use href="#c" transform="translate(300 180) scale(.22) translate(-300 -180)"/>
+      </g>
+      <g fill="none" stroke="var(--contour)" stroke-width="1" opacity=".3">
+        <path d="M-10 60c90-30 140 20 230-10s150-50 250-20 100 10 140 0"/>
+        <path d="M-10 320c120 30 200-30 300-10s160 40 320 0"/>
+      </g>
+      <path d="M70 290 C120 240 130 200 170 185 S250 120 300 150 S380 220 420 175 S455 125 470 110"
+            fill="none" stroke="var(--route)" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+      <g font-family="Overpass,sans-serif" font-weight="800" font-size="13" text-anchor="middle">
+        <g fill="var(--bg)" stroke="var(--route)" stroke-width="3">
+          <circle cx="70" cy="290" r="13"/><circle cx="170" cy="185" r="13"/><circle cx="240" cy="140" r="13"/>
+          <circle cx="300" cy="150" r="13"/><circle cx="420" cy="175" r="13"/><circle cx="470" cy="110" r="13"/>
+        </g>
+        <g fill="var(--ink)">
+          <text x="70" y="295">1</text><text x="170" y="190">2</text><text x="240" y="145">3</text><text x="300" y="155">4</text>
+          <text x="420" y="180">5</text><text x="470" y="115">6</text>
+        </g>
+      </g>
+      <g font-family="Overpass,sans-serif" font-size="12" font-weight="600" fill="var(--soft)">
+        <text x="40" y="330">the lab bench</text><text x="430" y="70">everyday data</text>
+      </g>
+    </svg>
+    <figcaption class="legend">
+      <a href="#p1"><i>1</i> Fitness &amp; cognition</a>
+      <a href="#p2"><i>2</i> Aging &amp; dementia</a>
+      <a href="#p3"><i>3</i> Inactivity &amp; costs</a>
+      <a href="#p4"><i>4</i> Mental health at work</a>
+      <a href="#p5"><i>5</i> Brain signals</a>
+      <a href="#p6"><i>6</i> Readiness check</a>
+    </figcaption>
+  </figure>
+</div></section>
+
+<style>
+.note{border-bottom:1px solid var(--line)}
+.note p{max-width:62em;margin:0;font-size:17px}
+</style>
+<section class="band note"><div class="wrap">
+  <p><b>About these projects.</b> They are <b>learning projects</b>, built to practice and show data skills. They make <b>no causal claims</b>, they are <b>not official estimates</b>, and some use <b>fictional or synthetic data</b>, which each project states clearly. Every project explains what I learned and where its limits are.</p>
+</div></section>
+
+<style>
+.projects h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+.projects .intro{color:var(--soft);max-width:40em;margin:10px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card[hidden]{display:none}
+.card .pic{position:relative;aspect-ratio:16/9;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.card .pic img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain}
+.card .pic.none{background:var(--sea);font-weight:800;font-size:46px;color:var(--route);display:grid;place-items:center}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .num{font-weight:800;color:var(--route);font-size:14px}
+.card h3{font-size:21px;font-weight:800}
+.card p{margin:0}
+.card .same{font-size:14px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--sea)}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:auto;padding-top:6px}
+.links a{font-weight:700;text-decoration-color:var(--route);text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+</style>
+<section class="band projects" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="intro">Filter by skill. The subject changes from project to project, but the method carries over, so each card also says where else the same approach applies.</p>
+  <div class="chips" role="group" aria-label="Filter projects by skill">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="stats" aria-pressed="false">Statistics</button>
+    <button type="button" data-f="sql" aria-pressed="false">SQL &amp; data cleaning</button>
+    <button type="button" data-f="ml" aria-pressed="false">Machine learning</button>
+    <button type="button" data-f="signals" aria-pressed="false">Physiological signals</button>
+    <button type="button" data-f="public" aria-pressed="false">Public data</button>
+  </div>
+
+  <div class="grid">
+    <article class="card" id="p1" data-s="stats">
+      <div class="pic"><img src="img/p1.png" alt="Regression coefficients for Stroop card 3 time" loading="lazy"></div>
+      <div class="body">
+        <span class="num">1 · Research data</span>
+        <h3>Functional fitness, genetics and executive function in older adults</h3>
+        <p>I redid my first-author PhD paper in Python and checked it against the published results: 17 of 18 key numbers match. The real data stay private; a synthetic dataset lets anyone run the code.</p>
+        <ul class="tags"><li>ANOVA &amp; ANCOVA</li><li>Chi-square</li><li>Linear regression</li><li>Synthetic data</li></ul>
+        <p class="same">Same method applies to: auditing any published report or dashboard before reusing its numbers.</p>
+        <div class="links"><a href="https://github.com/jessica-salles/aging-fitness-cognition">Repository</a><a href="notebooks/aging-fitness-cognition.html">Notebook</a></div>
+      </div>
+    </article>
+
+    <article class="card" id="p2" data-s="sql public">
+      <div class="pic"><img src="img/p2.png" alt="Estimated number of people with dementia in Brazil, 2015 to 2060" loading="lazy"></div>
+      <div class="body">
+        <span class="num">2 · Public data</span>
+        <h3>Population aging and dementia in Brazil</h3>
+        <p>Published prevalence rates applied in SQL to IBGE population projections: about 3.0 million people with dementia in 2025 and 7.1 million in 2050, within 2% of the official report. <b>Not an official estimate.</b></p>
+        <ul class="tags"><li>SQL joins</li><li>Projections</li><li>Validation</li><li>Scenarios</li></ul>
+        <p class="same">Same method applies to: demand forecasting from demographic or customer-base projections.</p>
+        <div class="links"><a href="https://github.com/jessica-salles/aging-dementia-brazil">Repository</a><a href="notebooks/aging-dementia-brazil.html">Notebook</a></div>
+      </div>
+    </article>
+
+    <article class="card" id="p3" data-s="stats public">
+      <div class="pic"><img src="img/p3.png" alt="Hospital spending attributable to physical inactivity by disease" loading="lazy"></div>
+      <div class="body">
+        <span class="num">3 · Public data</span>
+        <h3>Physical inactivity and hospital costs in Brazil's public health system</h3>
+        <p>Ten years of SUS hospital spending, adjusted for inflation, and the share linked to physical inactivity with a published method: about R$ 185 to 216 million in 2025. A <b>model-based estimate</b>, shown as a range, with an interactive Tableau dashboard.</p>
+        <ul class="tags"><li>Inflation adjustment</li><li>Attributable fraction</li><li>Sensitivity analysis</li><li>Tableau dashboard</li></ul>
+        <p class="same">Same method applies to: estimating how much of a cost or loss is linked to one driver.</p>
+        <div class="links"><a href="https://github.com/jessica-salles/physical-inactivity-sus-costs">Repository</a><a href="notebooks/physical-inactivity-sus-costs.html">Notebook</a><a href="https://public.tableau.com/app/profile/jessica.salles.henrique/viz/physical-inactivity-sus-costs/Dashboard1">Dashboard</a></div>
+      </div>
+    </article>
+
+    <article class="card" id="p4" data-s="ml sql public">
+      <div class="pic"><img src="img/p4.png" alt="Gains chart for the employee attrition model" loading="lazy"></div>
+      <div class="body">
+        <span class="num">4 · People analytics</span>
+        <h3>Mental health and safety at work</h3>
+        <p>Official sick-leave data, an employee attrition model on <b>fictional</b> IBM data (the top 20% of predicted risk holds 58% of leavers) with a cost estimate, and SQL on half a million work-accident reports.</p>
+        <ul class="tags"><li>Logistic regression</li><li>ROC AUC &amp; gains</li><li>SQL window functions</li><li>PDF extraction</li></ul>
+        <p class="same">Same method applies to: customer churn, retention budgets and messy operational logs.</p>
+        <div class="links"><a href="https://github.com/jessica-salles/workplace-mental-health">Repository</a><a href="notebooks/workplace-mental-health.html">Notebook, parts 1–2</a><a href="notebooks/work-accidents-sql.html">Notebook, part 3</a></div>
+      </div>
+    </article>
+
+    <article class="card" id="p5" data-s="ml signals">
+      <div class="pic"><img src="img/p5.png" alt="Average fNIRS response by workload level" loading="lazy"></div>
+      <div class="body">
+        <span class="num">5 · Physiological signals</span>
+        <h3>Can brain signals tell low and high mental workload apart?</h3>
+        <p>fNIRS recordings from 68 people turned into a feature table and a simple classifier: 62% accuracy on new people. A careless split shows 92%, which is data leakage, and the project shows why.</p>
+        <ul class="tags"><li>Feature engineering</li><li>Grouped validation</li><li>Data leakage</li></ul>
+        <p class="same">Same method applies to: sensor, wearable and machine data, wherever records repeat per person or device.</p>
+        <div class="links"><a href="https://github.com/jessica-salles/fnirs-mental-workload">Repository</a><a href="notebooks/fnirs-mental-workload.html">Notebook</a></div>
+      </div>
+    </article>
+
+    <article class="card" id="p6" data-s="stats signals">
+      <div class="pic"><img src="img/p6.png" alt="ROC curves comparing a group cut-off and a personal baseline" loading="lazy"></div>
+      <div class="body">
+        <span class="num">6 · Workplace safety</span>
+        <h3>Is this person ready for the shift? A cognitive readiness check</h3>
+        <p>Reaction times before and after a night without sleep: a personal baseline against a group cut-off, and what each threshold costs in false alarms and missed cases. <b>Not a validated tool.</b></p>
+        <ul class="tags"><li>Paired tests</li><li>ROC curves</li><li>Threshold trade-offs</li></ul>
+        <p class="same">Same method applies to: fraud and anomaly alerts measured against each customer's own normal.</p>
+        <div class="links"><a href="https://github.com/jessica-salles/cognitive-readiness-check">Repository</a><a href="notebooks/cognitive-readiness-check.html">Notebook</a></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.about h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:16px}
+.about h3{font-size:20px;font-weight:800;margin:0 0 10px}
+.about p{max-width:36em}
+.about ul{margin:0 0 22px;padding-left:20px}
+.about li{margin-bottom:6px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <div>
+    <h2>My path</h2>
+    <p>I hold a PhD in Neuroscience from the Federal University of São Paulo (UNIFESP), with research experience across academic institutions in Brazil and the United States. My academic journey has shaped my critical thinking, problem-solving and ability to approach complex scientific questions with curiosity and rigor.</p>
+    <p>I am now expanding my skill set through postgraduate studies in Data Science and AI, developing hands-on experience with Python, SQL and machine learning, and exploring how these tools can be applied across different fields.</p>
+  </div>
+  <div>
+    <h3>What I bring to a team</h3>
+    <ul>
+      <li><b>Scientific thinking:</b> asking meaningful questions and interpreting evidence with rigor.</li>
+      <li><b>Attention to detail:</b> identifying inconsistencies and valuing data quality.</li>
+      <li><b>Clear communication:</b> translating findings into accessible insights for different audiences.</li>
+      <li><b>Adaptability and curiosity:</b> embracing new subjects, learning unfamiliar concepts and working across different fields.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.contact h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:12px}
+.contact p{max-width:40em;margin:0 0 20px}
+footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I am based in São Paulo, Brazil. If you would like to talk about data, research or any of these projects, the quickest way to reach me is LinkedIn.</p>
+  <div class="cta">
+    <a class="btn main" href="https://www.linkedin.com/in/jessicasalleshenrique/">LinkedIn</a>
+    <a class="btn" href="https://github.com/jessica-salles">GitHub</a>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 Jessica Salles Henrique · Learning projects; see each repository for data sources and licences.</div></footer>
+
+<script>
+{
+  const buttons = document.querySelectorAll('.chips button');
+  const cards = document.querySelectorAll('.card');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const f = b.dataset.f;
+    buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    cards.forEach(c => { c.hidden = f !== 'all' && !c.dataset.s.split(' ').includes(f); });
+  }));
+}
+</script>
+</body>
+</html>
